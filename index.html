@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>请用浏览器打开</title>
+    <style>
+        body{margin:0;padding:20px;font-family:Arial;text-align:center;background:#f5f5f5;}
+        .container{max-width:500px;margin:50px auto;padding:30px;background:white;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+        h1{color:#333;font-size:24px;}
+        p{color:#666;font-size:16px;margin:20px 0;}
+        #linkInput{width:100%;padding:12px;margin:10px 0;border:1px solid #ddd;border-radius:5px;box-sizing:border-box;}
+        .btn{padding:12px 30px;background:#07c160;color:white;border:none;border-radius:5px;font-size:16px;cursor:pointer;margin-top:10px;}
+        .btn:hover{background:#06a856;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>微信内暂不支持直接打开</h1>
+        <p>请按以下步骤操作，访问目标页面：</p>
+        <p>1. 点击下方按钮复制链接</p>
+        <p>2. 打开手机自带浏览器（如Safari、Chrome）</p>
+        <p>3. 粘贴链接并打开</p>
+        
+        <!-- 替换【你的B网站链接】为实际要跳转的地址 -->
+        <input type="text" id="linkInput" value="http://b6i.cn/2fKpU7" readonly>
+        <button class="btn" onclick="copyLink()">复制链接</button>
+    </div>
+
+    <script>
+        // 复制链接功能
+        function copyLink() {
+            const input = document.getElementById('linkInput');
+            input.select();
+            document.execCommand('copy');
+            alert('链接已复制！请打开手机浏览器粘贴访问');
+        }
+    </script>
+</body>
+</html>
